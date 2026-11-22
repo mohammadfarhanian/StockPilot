@@ -1,0 +1,38 @@
+{
+  "selection_cutoff": "2010-11-29",
+  "last_development_week": "2011-09-05",
+  "first_holdout_week": "2011-09-12",
+  "last_holdout_week": "2011-11-28",
+  "holdout_weeks": 12,
+  "origin_weeks": [
+    "2010-12-06",
+    "2011-01-03",
+    "2011-01-31",
+    "2011-02-28",
+    "2011-03-28",
+    "2011-04-25",
+    "2011-05-23",
+    "2011-06-20",
+    "2011-07-18",
+    "2011-08-15",
+    "2011-08-29"
+  ],
+  "skipped_origins": [],
+  "cohort_skipped_inactive_not_scored": true,
+  "candidate_rows": 273,
+  "cohort_size": 30,
+  "cohort_selection_uses_only_weeks_lte": "2010-11-29",
+  "calibration_uses_only_development": true,
+  "full_holdout_has_not_been_scored": true,
+  "inactive_target_week_not_filtered": true,
+  "config": {
+    "selection_weeks": 52,
+    "holdout_weeks": 12,
+    "high_volume_skus": 24,
+    "intermittent_skus": 6,
+    "origin_step_weeks": 4,
+    "iterations": 160,
+    "random_seed": 27
+  },
+  "input_panel_sha256": "2bdf3fa8ac9f2d36594ad4bdb052c5cd2b4cd37f0f55b546a19de1c05ac71bb1"
+}

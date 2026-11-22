@@ -1,0 +1,429 @@
+{
+  "overall": {
+    "baseline_last": {
+      "n": 273,
+      "mae": 295.406593,
+      "wape": 0.877064,
+      "bias": 54.373626,
+      "wape_note": null
+    },
+    "baseline_ma4": {
+      "n": 273,
+      "mae": 236.222527,
+      "wape": 0.701346,
+      "bias": 56.264652,
+      "wape_note": null
+    },
+    "baseline_seasonal": {
+      "n": 273,
+      "mae": 303.556777,
+      "wape": 0.901262,
+      "bias": 85.0,
+      "wape_note": null
+    },
+    "catboost": {
+      "n": 273,
+      "mae": 199.344488,
+      "wape": 0.591855,
+      "bias": -43.876103,
+      "wape_note": null
+    }
+  },
+  "segments": {
+    "high_volume": {
+      "baseline_last": {
+        "n": 256,
+        "mae": 315.003906,
+        "wape": 0.877009,
+        "bias": 57.964844,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 256,
+        "mae": 251.889648,
+        "wape": 0.701291,
+        "bias": 59.981445,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 256,
+        "mae": 323.707031,
+        "wape": 0.90124,
+        "bias": 90.636719,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 256,
+        "mae": 212.524401,
+        "wape": 0.591694,
+        "bias": -46.847558,
+        "wape_note": null
+      }
+    },
+    "intermittent": {
+      "baseline_last": {
+        "n": 17,
+        "mae": 0.294118,
+        "wape": null,
+        "bias": 0.294118,
+        "wape_note": "undefined: zero observed-sales denominator"
+      },
+      "baseline_ma4": {
+        "n": 17,
+        "mae": 0.294118,
+        "wape": null,
+        "bias": 0.294118,
+        "wape_note": "undefined: zero observed-sales denominator"
+      },
+      "baseline_seasonal": {
+        "n": 17,
+        "mae": 0.117647,
+        "wape": null,
+        "bias": 0.117647,
+        "wape_note": "undefined: zero observed-sales denominator"
+      },
+      "catboost": {
+        "n": 17,
+        "mae": 0.87051,
+        "wape": null,
+        "bias": 0.87051,
+        "wape_note": "undefined: zero observed-sales denominator"
+      }
+    }
+  },
+  "origin_weeks": {
+    "2010-12-06": {
+      "baseline_last": {
+        "n": 29,
+        "mae": 132.655172,
+        "wape": 0.410215,
+        "bias": -15.068966,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 29,
+        "mae": 233.215517,
+        "wape": 0.721183,
+        "bias": 224.939655,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 29,
+        "mae": 280.206897,
+        "wape": 0.866496,
+        "bias": 113.034483,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 29,
+        "mae": 126.779093,
+        "wape": 0.392045,
+        "bias": 43.579949,
+        "wape_note": null
+      }
+    },
+    "2011-01-03": {
+      "baseline_last": {
+        "n": 24,
+        "mae": 304.625,
+        "wape": 0.928499,
+        "bias": 15.458333,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 24,
+        "mae": 237.03125,
+        "wape": 0.722473,
+        "bias": -85.114583,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 24,
+        "mae": 281.375,
+        "wape": 0.857633,
+        "bias": -35.791667,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 24,
+        "mae": 260.524789,
+        "wape": 0.794081,
+        "bias": -129.098889,
+        "wape_note": null
+      }
+    },
+    "2011-01-31": {
+      "baseline_last": {
+        "n": 24,
+        "mae": 462.75,
+        "wape": 2.472946,
+        "bias": 308.333333,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 24,
+        "mae": 274.3125,
+        "wape": 1.465932,
+        "bias": 154.833333,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 24,
+        "mae": 303.708333,
+        "wape": 1.623024,
+        "bias": 170.041667,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 24,
+        "mae": 189.094182,
+        "wape": 1.010523,
+        "bias": 75.798378,
+        "wape_note": null
+      }
+    },
+    "2011-02-28": {
+      "baseline_last": {
+        "n": 25,
+        "mae": 178.52,
+        "wape": 0.461197,
+        "bias": -118.76,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 25,
+        "mae": 167.33,
+        "wape": 0.432288,
+        "bias": -119.97,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 25,
+        "mae": 303.4,
+        "wape": 0.783817,
+        "bias": 17.96,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 25,
+        "mae": 207.488419,
+        "wape": 0.536035,
+        "bias": -166.933718,
+        "wape_note": null
+      }
+    },
+    "2011-03-28": {
+      "baseline_last": {
+        "n": 25,
+        "mae": 461.52,
+        "wape": 1.465887,
+        "bias": 321.92,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 25,
+        "mae": 277.64,
+        "wape": 0.881845,
+        "bias": 145.72,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 25,
+        "mae": 321.28,
+        "wape": 1.020455,
+        "bias": 162.72,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 25,
+        "mae": 195.208106,
+        "wape": 0.620023,
+        "bias": 53.404474,
+        "wape_note": null
+      }
+    },
+    "2011-04-25": {
+      "baseline_last": {
+        "n": 25,
+        "mae": 239.84,
+        "wape": 0.646748,
+        "bias": -77.52,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 25,
+        "mae": 157.08,
+        "wape": 0.423579,
+        "bias": 25.52,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 25,
+        "mae": 267.96,
+        "wape": 0.722576,
+        "bias": 85.96,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 25,
+        "mae": 168.051712,
+        "wape": 0.453165,
+        "bias": -97.79182,
+        "wape_note": null
+      }
+    },
+    "2011-05-23": {
+      "baseline_last": {
+        "n": 23,
+        "mae": 497.608696,
+        "wape": 1.758065,
+        "bias": 375.608696,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 23,
+        "mae": 336.978261,
+        "wape": 1.190553,
+        "bias": 261.130435,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 23,
+        "mae": 217.304348,
+        "wape": 0.767742,
+        "bias": -16.956522,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 23,
+        "mae": 211.135647,
+        "wape": 0.745948,
+        "bias": 100.825285,
+        "wape_note": null
+      }
+    },
+    "2011-06-20": {
+      "baseline_last": {
+        "n": 24,
+        "mae": 147.166667,
+        "wape": 0.684629,
+        "bias": 76.083333,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 24,
+        "mae": 140.75,
+        "wape": 0.654778,
+        "bias": 114.291667,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 24,
+        "mae": 536.791667,
+        "wape": 2.497189,
+        "bias": 531.375,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 24,
+        "mae": 154.197765,
+        "wape": 0.717338,
+        "bias": 110.661024,
+        "wape_note": null
+      }
+    },
+    "2011-07-18": {
+      "baseline_last": {
+        "n": 25,
+        "mae": 329.12,
+        "wape": 0.655513,
+        "bias": -153.36,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 25,
+        "mae": 302.4,
+        "wape": 0.602294,
+        "bias": -157.96,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 25,
+        "mae": 328.92,
+        "wape": 0.655115,
+        "bias": -165.8,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 25,
+        "mae": 306.777678,
+        "wape": 0.611014,
+        "bias": -240.897727,
+        "wape_note": null
+      }
+    },
+    "2011-08-15": {
+      "baseline_last": {
+        "n": 24,
+        "mae": 278.625,
+        "wape": 0.651564,
+        "bias": -16.791667,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 24,
+        "mae": 290.34375,
+        "wape": 0.678968,
+        "bias": 35.46875,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 24,
+        "mae": 209.041667,
+        "wape": 0.488843,
+        "bias": -75.958333,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 24,
+        "mae": 223.605724,
+        "wape": 0.522901,
+        "bias": -139.293989,
+        "wape_note": null
+      }
+    },
+    "2011-08-29": {
+      "baseline_last": {
+        "n": 25,
+        "mae": 259.72,
+        "wape": 0.729223,
+        "bias": -74.36,
+        "wape_note": null
+      },
+      "baseline_ma4": {
+        "n": 25,
+        "mae": 189.81,
+        "wape": 0.532935,
+        "bias": 9.23,
+        "wape_note": null
+      },
+      "baseline_seasonal": {
+        "n": 25,
+        "mae": 290.64,
+        "wape": 0.816038,
+        "bias": 145.76,
+        "wape_note": null
+      },
+      "catboost": {
+        "n": 25,
+        "mae": 163.681791,
+        "wape": 0.459574,
+        "bias": -91.56412,
+        "wape_note": null
+      }
+    }
+  },
+  "meaning": "1-week-ahead observed-sales error, not latent demand or real inventory impact",
+  "selected_method": "catboost",
+  "evaluation_design": "matching origin/SKU pairs for all baseline and CatBoost candidates"
+}

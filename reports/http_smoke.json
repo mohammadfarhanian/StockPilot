@@ -1,0 +1,81 @@
+{
+  "endpoint": "http://127.0.0.1:8766",
+  "checked_utc": "2026-11-22T13:24:23.936840+00:00",
+  "sku_id": "15036",
+  "as_of_week": "2011-09-05",
+  "artifact_metadata_sha256": "314248dea4eb512e2475d124c688ea9d54980778d2c4f2fa4647ecce73a99bce",
+  "model_sha256": "ab7a45db68632413aedcdac0f04b0cc31ed5af467f746b64d33c0d93dc040235",
+  "api_source_sha256": "b8bc78e38bff60099df20e1cc7538685dccd4bddcb8bbbf1619a0ef75f3b5922",
+  "service_source_sha256": "17bbb1a7722046f289cbe3262b8afc95096108f01314af26e338845b72f8a91e",
+  "checks": [
+    {
+      "check": "health",
+      "status": 200,
+      "expected": 200,
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "valid_forecast",
+      "status": 200,
+      "expected": 200,
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "valid_simulation",
+      "status": 200,
+      "expected": 200,
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unknown_sku",
+      "status": 404,
+      "expected": 404,
+      "pass": true,
+      "detail": "SKU NO_SUCH_SKU is not in frozen cohort"
+    },
+    {
+      "check": "negative_stock",
+      "status": 422,
+      "expected": 422,
+      "pass": true,
+      "detail": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "body",
+            "opening_stock"
+          ],
+          "msg": "Input should be greater than or equal to 0",
+          "input": -1,
+          "ctx": {
+            "ge": 0
+          }
+        }
+      ]
+    },
+    {
+      "check": "unsupported_horizon",
+      "status": 422,
+      "expected": 422,
+      "pass": true,
+      "detail": [
+        {
+          "type": "less_than_equal",
+          "loc": [
+            "body",
+            "horizon_weeks"
+          ],
+          "msg": "Input should be less than or equal to 1",
+          "input": 4,
+          "ctx": {
+            "le": 1
+          }
+        }
+      ]
+    }
+  ],
+  "all_passed": true
+}

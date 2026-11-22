@@ -1,0 +1,264 @@
+{
+  "disclaimer": "SIMULATION ONLY: demand is resampled historical observed sales; opening stock, lead time, costs and supplier behavior are hypothetical. No real savings or stockout reduction is measured.",
+  "assumptions": {
+    "opening_stock": 100,
+    "lead_time_weeks": 2,
+    "weeks": 8,
+    "holding_cost_per_unit_week": 0.1,
+    "shortage_cost_per_unit": 3.0,
+    "fixed_order_cost": 5.0,
+    "seed": 27,
+    "demand_proxy": "seeded bootstrap of last 16 as-of weeks of observed sales (or fewer if >=8)",
+    "inventory_timing": "receipts and orders at week start, no same-week delivery; lost unmet demand",
+    "cost_scope": "holding, simulated shortage penalty and fixed order fee only; not purchasing costs",
+    "policy": "static forecast rate; order-up-to ceil(rate * (lead_time_weeks + 1))"
+  },
+  "paired_demand_proxy_units": [
+    397,
+    268,
+    1285,
+    167,
+    215,
+    193,
+    638,
+    167
+  ],
+  "baseline_policy": {
+    "policy_weekly_rate": 129.0,
+    "order_up_to_units": 387,
+    "trajectory": [
+      {
+        "week": 1,
+        "received_units": 0,
+        "available_units": 100,
+        "demand_proxy_units": 397,
+        "sold_units": 100,
+        "simulated_unmet_units": 297,
+        "ending_stock": 0,
+        "ordered_units": 287,
+        "in_transit_units": 287
+      },
+      {
+        "week": 2,
+        "received_units": 0,
+        "available_units": 0,
+        "demand_proxy_units": 268,
+        "sold_units": 0,
+        "simulated_unmet_units": 268,
+        "ending_stock": 0,
+        "ordered_units": 100,
+        "in_transit_units": 387
+      },
+      {
+        "week": 3,
+        "received_units": 287,
+        "available_units": 287,
+        "demand_proxy_units": 1285,
+        "sold_units": 287,
+        "simulated_unmet_units": 998,
+        "ending_stock": 0,
+        "ordered_units": 0,
+        "in_transit_units": 100
+      },
+      {
+        "week": 4,
+        "received_units": 100,
+        "available_units": 100,
+        "demand_proxy_units": 167,
+        "sold_units": 100,
+        "simulated_unmet_units": 67,
+        "ending_stock": 0,
+        "ordered_units": 287,
+        "in_transit_units": 287
+      },
+      {
+        "week": 5,
+        "received_units": 0,
+        "available_units": 0,
+        "demand_proxy_units": 215,
+        "sold_units": 0,
+        "simulated_unmet_units": 215,
+        "ending_stock": 0,
+        "ordered_units": 100,
+        "in_transit_units": 387
+      },
+      {
+        "week": 6,
+        "received_units": 287,
+        "available_units": 287,
+        "demand_proxy_units": 193,
+        "sold_units": 193,
+        "simulated_unmet_units": 0,
+        "ending_stock": 94,
+        "ordered_units": 0,
+        "in_transit_units": 100
+      },
+      {
+        "week": 7,
+        "received_units": 100,
+        "available_units": 194,
+        "demand_proxy_units": 638,
+        "sold_units": 194,
+        "simulated_unmet_units": 444,
+        "ending_stock": 0,
+        "ordered_units": 193,
+        "in_transit_units": 193
+      },
+      {
+        "week": 8,
+        "received_units": 0,
+        "available_units": 0,
+        "demand_proxy_units": 167,
+        "sold_units": 0,
+        "simulated_unmet_units": 167,
+        "ending_stock": 0,
+        "ordered_units": 194,
+        "in_transit_units": 387
+      }
+    ],
+    "simulated_demand_units": 3330,
+    "simulated_fulfilled_units": 874,
+    "simulated_unmet_units": 2456,
+    "simulated_stockout_weeks": 7,
+    "simulated_fill_rate": 0.26246246246246246,
+    "total_ordered_units": 1161,
+    "ending_inventory_units": 0,
+    "outstanding_orders_units": 387,
+    "hypothetical_costs": {
+      "holding": 9.4,
+      "unmet_demand": 7368.0,
+      "fixed_orders": 30.0,
+      "total": 7407.4
+    }
+  },
+  "forecast_policy": {
+    "policy_weekly_rate": 179.5404,
+    "order_up_to_units": 539,
+    "trajectory": [
+      {
+        "week": 1,
+        "received_units": 0,
+        "available_units": 100,
+        "demand_proxy_units": 397,
+        "sold_units": 100,
+        "simulated_unmet_units": 297,
+        "ending_stock": 0,
+        "ordered_units": 439,
+        "in_transit_units": 439
+      },
+      {
+        "week": 2,
+        "received_units": 0,
+        "available_units": 0,
+        "demand_proxy_units": 268,
+        "sold_units": 0,
+        "simulated_unmet_units": 268,
+        "ending_stock": 0,
+        "ordered_units": 100,
+        "in_transit_units": 539
+      },
+      {
+        "week": 3,
+        "received_units": 439,
+        "available_units": 439,
+        "demand_proxy_units": 1285,
+        "sold_units": 439,
+        "simulated_unmet_units": 846,
+        "ending_stock": 0,
+        "ordered_units": 0,
+        "in_transit_units": 100
+      },
+      {
+        "week": 4,
+        "received_units": 100,
+        "available_units": 100,
+        "demand_proxy_units": 167,
+        "sold_units": 100,
+        "simulated_unmet_units": 67,
+        "ending_stock": 0,
+        "ordered_units": 439,
+        "in_transit_units": 439
+      },
+      {
+        "week": 5,
+        "received_units": 0,
+        "available_units": 0,
+        "demand_proxy_units": 215,
+        "sold_units": 0,
+        "simulated_unmet_units": 215,
+        "ending_stock": 0,
+        "ordered_units": 100,
+        "in_transit_units": 539
+      },
+      {
+        "week": 6,
+        "received_units": 439,
+        "available_units": 439,
+        "demand_proxy_units": 193,
+        "sold_units": 193,
+        "simulated_unmet_units": 0,
+        "ending_stock": 246,
+        "ordered_units": 0,
+        "in_transit_units": 100
+      },
+      {
+        "week": 7,
+        "received_units": 100,
+        "available_units": 346,
+        "demand_proxy_units": 638,
+        "sold_units": 346,
+        "simulated_unmet_units": 292,
+        "ending_stock": 0,
+        "ordered_units": 193,
+        "in_transit_units": 193
+      },
+      {
+        "week": 8,
+        "received_units": 0,
+        "available_units": 0,
+        "demand_proxy_units": 167,
+        "sold_units": 0,
+        "simulated_unmet_units": 167,
+        "ending_stock": 0,
+        "ordered_units": 346,
+        "in_transit_units": 539
+      }
+    ],
+    "simulated_demand_units": 3330,
+    "simulated_fulfilled_units": 1178,
+    "simulated_unmet_units": 2152,
+    "simulated_stockout_weeks": 7,
+    "simulated_fill_rate": 0.35375375375375373,
+    "total_ordered_units": 1617,
+    "ending_inventory_units": 0,
+    "outstanding_orders_units": 539,
+    "hypothetical_costs": {
+      "holding": 24.6,
+      "unmet_demand": 6456.0,
+      "fixed_orders": 30.0,
+      "total": 6510.6
+    }
+  },
+  "hypothetical_cost_difference_forecast_minus_baseline": -896.8,
+  "sku_id": "15036",
+  "as_of_week": "2011-09-05",
+  "forecast": {
+    "sku_id": "15036",
+    "as_of_week": "2011-09-05",
+    "target_week": "2011-09-12",
+    "horizon_weeks": 1,
+    "target": "observed gross sales units (NOT latent demand)",
+    "selected_method": "catboost",
+    "selected_forecast_units": 179.5404,
+    "baseline_ma4_units": 129.0,
+    "empirical_interval_lower_units": 0.0,
+    "empirical_interval_upper_units": 652.7771,
+    "interval_nominal_coverage": 0.9,
+    "interval_dev_coverage_optimistic": 0.901099,
+    "interval_independent_coverage": 0.891156,
+    "interval_holdout_samples": 294,
+    "warning": "Interval is calibrated on development; independent historical holdout coverage is measured when available, not guaranteed future coverage"
+  },
+  "baseline_method": "trailing_4_week_mean",
+  "candidate_method": "catboost"
+}

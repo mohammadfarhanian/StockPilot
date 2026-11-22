@@ -1,0 +1,35 @@
+{
+  "source": "UCI Online Retail II (DOI: 10.24432/C5CG6D)",
+  "target": "gross positive observed merchandise units; NOT latent demand",
+  "line_kinds": {
+    "sale": 1013712,
+    "return_or_cancellation": 21220,
+    "excluded_invalid_or_non_merchandise": 7341,
+    "excluded_zero_price": 2575
+  },
+  "gross_sales_units": 11210039,
+  "returns_or_cancellations_units": 1024399,
+  "sale_skus": 4704,
+  "exact_duplicates_retained": 11814,
+  "invalid_invoice_dates": 0,
+  "negative_quantity_lines": 22557,
+  "zero_or_negative_price_lines": 6029,
+  "unverified_cancellation_linkage": true,
+  "cutover": {
+    "cutover": "2010-12-01",
+    "sheets": {
+      "Year 2009-2010": {
+        "raw_rows": 525461,
+        "rows_excluded_overlap": 22523,
+        "rows_retained_for_audit": 502938
+      },
+      "Year 2010-2011": {
+        "raw_rows": 541910,
+        "rows_excluded_overlap": 0,
+        "rows_retained_for_audit": 541910
+      }
+    },
+    "total_raw_rows": 1067371,
+    "total_rows_after_cutover": 1044848
+  }
+}

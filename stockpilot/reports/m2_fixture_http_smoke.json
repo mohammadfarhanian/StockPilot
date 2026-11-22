@@ -1,0 +1,74 @@
+{
+  "source": "SYNTHETIC fixture only, NOT real UCI source",
+  "checks": [
+    {
+      "check": "health",
+      "status": 200,
+      "expected": 200,
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "valid_forecast",
+      "status": 200,
+      "expected": 200,
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "valid_simulation",
+      "status": 200,
+      "expected": 200,
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unknown_sku",
+      "status": 404,
+      "expected": 404,
+      "pass": true,
+      "detail": "SKU NO_SUCH_SKU is not in frozen cohort"
+    },
+    {
+      "check": "negative_stock",
+      "status": 422,
+      "expected": 422,
+      "pass": true,
+      "detail": [
+        {
+          "type": "greater_than_equal",
+          "loc": [
+            "body",
+            "opening_stock"
+          ],
+          "msg": "Input should be greater than or equal to 0",
+          "input": -1,
+          "ctx": {
+            "ge": 0
+          }
+        }
+      ]
+    },
+    {
+      "check": "unsupported_horizon",
+      "status": 422,
+      "expected": 422,
+      "pass": true,
+      "detail": [
+        {
+          "type": "less_than_equal",
+          "loc": [
+            "body",
+            "horizon_weeks"
+          ],
+          "msg": "Input should be less than or equal to 1",
+          "input": 4,
+          "ctx": {
+            "le": 1
+          }
+        }
+      ]
+    }
+  ],
+  "all_passed": true
+}

@@ -1,0 +1,60 @@
+{
+  "segments": {
+    "high_volume": {
+      "selected_skus": 24,
+      "selected_sku_ids": [
+        "15036",
+        "17003",
+        "20725",
+        "21212",
+        "21213",
+        "21232",
+        "21975",
+        "21977",
+        "21980",
+        "21982",
+        "22197",
+        "71459",
+        "84077",
+        "84270",
+        "84347",
+        "84568",
+        "84598",
+        "84755",
+        "84879",
+        "84991",
+        "84992",
+        "85099B",
+        "85099F",
+        "85123A"
+      ],
+      "possible_origin_sku_pairs": 264,
+      "scored_origin_sku_pairs": 256,
+      "positive_observed_target_rows": 245,
+      "zero_observed_target_rows": 11,
+      "eligible_at_saved_cutoff": 23,
+      "no_positive_dev_targets_warning": false
+    },
+    "intermittent": {
+      "selected_skus": 6,
+      "selected_sku_ids": [
+        "84798A",
+        "84966B",
+        "90011C",
+        "90024A",
+        "90176C",
+        "90179B"
+      ],
+      "possible_origin_sku_pairs": 66,
+      "scored_origin_sku_pairs": 17,
+      "positive_observed_target_rows": 0,
+      "zero_observed_target_rows": 17,
+      "eligible_at_saved_cutoff": 1,
+      "no_positive_dev_targets_warning": true
+    }
+  },
+  "selection_is_frozen_on_first_calendar_window": true,
+  "eligibility_uses_asof_activity_only": true,
+  "holdout_not_inspected": true,
+  "caution": "Low scored counts or all-zero target rows do not demonstrate intermittent-demand forecasting skill"
+}

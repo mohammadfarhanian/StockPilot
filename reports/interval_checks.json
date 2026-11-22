@@ -1,0 +1,15 @@
+{
+  "calibration_source": "development rolling-origin errors only; method chosen on the same folds",
+  "chosen_method": "catboost",
+  "nominal_coverage": 0.9,
+  "residual_radius_units": 473.2367107281399,
+  "calibration_samples": 273,
+  "realized_development_coverage_optimistic": 0.901099,
+  "mean_development_interval_width_units": 732.340369,
+  "development_segment_coverage_optimistic": {
+    "high_volume": 0.894531,
+    "intermittent": 1.0
+  },
+  "holdout_coverage": null,
+  "warning": "Empirical symmetric residual interval; no proven latent-demand or distribution-free coverage"
+}

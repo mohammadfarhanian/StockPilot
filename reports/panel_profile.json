@@ -1,0 +1,11 @@
+{
+  "panel_rows": 407390,
+  "sku_count": 4672,
+  "active_sku_weeks": 305168,
+  "assumed_active_zero_sales_weeks": 113779,
+  "assumed_inactive_sku_weeks": 102222,
+  "first_complete_week": "2009-12-07",
+  "last_complete_week": "2011-11-28",
+  "max_active_zero_weeks_after_sale": 8,
+  "activity_is_unverified_proxy": true
+}

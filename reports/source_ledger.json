@@ -1,0 +1,11 @@
+{
+  "source_name": "UCI Online Retail II",
+  "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "archive_url": "https://archive.ics.uci.edu/static/public/502/online+retail+ii.zip",
+  "doi": "10.24432/C5CG6D",
+  "citation": "Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D",
+  "source_license": "CC BY 4.0",
+  "local_workbook": "data/raw/online_retail_II.xlsx",
+  "local_workbook_sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "model_claims": "historical observed sales only; actual available inventory and latent demand unknown"
+}

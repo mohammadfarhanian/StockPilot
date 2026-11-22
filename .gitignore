@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.ruff_cache/
+.DS_Store
+# Original and generated transaction-level datasets stay local.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# Avoid tracking generated scripts' temporary files.
+*.tmp
+# Locally fitted machine-learning artifacts (reproduce with scripts/train.py).
+artifacts/*.cbm
+artifacts/*.json
+
+# Local credentials and private development configuration must never be staged.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+.coverage
+htmlcov/
+.mypy_cache/
+*.log
+# Prevent accidentally committing a packaged reviewer archive.
+StockPilot_Reviewer*.zip

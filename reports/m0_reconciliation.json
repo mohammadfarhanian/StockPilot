@@ -1,0 +1,23 @@
+{
+  "classified_sale_skus": 4704,
+  "full_week_panel_skus": 4672,
+  "sale_skus_only_in_excluded_partial_weeks": 32,
+  "excluded_sku_examples_first_10": [
+    "10109",
+    "15059A",
+    "16215",
+    "20673",
+    "20737",
+    "20739",
+    "21685",
+    "21767",
+    "21838",
+    "21854"
+  ],
+  "gross_units_full_weeks_from_transactions": 10820814,
+  "gross_units_in_panel": 10820814,
+  "gross_units_excluded_in_boundary_weeks": 389225,
+  "exact_duplicate_lines_retained_pending_source_semantics_review": 11814,
+  "overlap_rows_excluded_by_fixed_cutover": 22523,
+  "unverified_product_availability": true
+}
